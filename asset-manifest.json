@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/static/js/main.b45a3bed.js",
+    "index.html": "/index.html",
+    "main.b45a3bed.js.map": "/static/js/main.b45a3bed.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.b45a3bed.js"
+  ]
+}
